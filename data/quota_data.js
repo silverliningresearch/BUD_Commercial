@@ -11497,7 +11497,7 @@
     {
         "Airport_Airline": "STN-FR",
         "Quarter": "2026-Q4",
-        "Quota": 18.0
+        "Quota": 16.0
     },
     {
         "Airport_Airline": "SUF-FR",
@@ -11582,7 +11582,7 @@
     {
         "Airport_Airline": "AMS-KL",
         "Quarter": "2026-Q4",
-        "Quota": 21.0
+        "Quota": 19.0
     },
     {
         "Airport_Airline": "LUX-LG",
@@ -11592,12 +11592,12 @@
     {
         "Airport_Airline": "FRA-LH",
         "Quarter": "2026-Q4",
-        "Quota": 22.0
+        "Quota": 19.0
     },
     {
         "Airport_Airline": "MUC-LH",
         "Quarter": "2026-Q4",
-        "Quota": 16.0
+        "Quota": 14.0
     },
     {
         "Airport_Airline": "WAW-LO",
